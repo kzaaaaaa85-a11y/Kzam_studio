@@ -557,8 +557,10 @@
     "keyword": "قبل وبعد ستوري عرض كافيه",
     "audience": "cafes",
     "angle": "ستوري عرض مزدحم بالكلام ثم نسخة فيها سطر واحد وسعر ووقت",
-    "status": "pending",
-    "pillar": "before_after"
+    "status": "drafted",
+    "pillar": "before_after",
+    "slug": "cafe-offer-story-before-after",
+    "seq": 57
   },
   {
     "keyword": "قبل وبعد منيو مطعم",
@@ -657,5 +659,40 @@
     "angle": "5 هايلايت تجاوب الزبونة قبل ما تراسلك: الأسعار والمكان والحجز",
     "status": "pending",
     "pillar": "beauty"
+  },
+  {
+    "keyword": "أفكار ريلز للمطاعم",
+    "audience": "restaurants",
+    "angle": "6 لقطات ريلز تتصور في المطبخ بالجوال في أقل من 15 ثانية، وإيش تكتب على أول لقطة",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "منشورات رمضان للمطاعم",
+    "audience": "restaurants",
+    "angle": "جدول محتوى رمضان: قبل الشهر بأسبوعين، الفطور، السحور، العيد، مع كابشن لكل مرحلة",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "كابشن طبق جديد مطعم",
+    "audience": "restaurants",
+    "angle": "صيغ كابشن لإطلاق طبق جديد: اسم الطبق، المكونات، السعر، من متى متوفر",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "أفكار محتوى مطعم بيتزا",
+    "audience": "restaurants",
+    "angle": "لقطات البيتزا اللي توقف التمرير: سحب الجبن، الفرن، التقطيع، وجدول أسبوع",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "إعلان توصيل مطعم انستقرام",
+    "audience": "restaurants",
+    "angle": "منشور وستوري التوصيل: المناطق، الحد الأدنى، وقت الوصول، ورابط الطلب",
+    "status": "pending",
+    "pillar": "restaurant"
   }
 ]
