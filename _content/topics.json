@@ -264,8 +264,10 @@
     "keyword": "منيو مطعم على انستقرام",
     "audience": "restaurants",
     "angle": "كيف تعرض المنيو في الهايلايت وفي منشور مثبت",
-    "status": "pending",
-    "pillar": "restaurant"
+    "status": "drafted",
+    "pillar": "restaurant",
+    "slug": "restaurant-instagram-menu",
+    "seq": 58
   },
   {
     "keyword": "صفحة هبوط لمطعم",
