@@ -534,7 +534,9 @@
     "audience": "cafes",
     "angle": "مشروبات الشتا على انستقرام: هوت شوكليت وسحلب، صورة، كابشن، وموعد نشر",
     "pillar": "cafe",
-    "status": "pending"
+    "status": "drafted",
+    "slug": "cafe-winter-post-ideas",
+    "seq": 60
   },
   {
     "keyword": "تصوير الحلا في الكافيه",
