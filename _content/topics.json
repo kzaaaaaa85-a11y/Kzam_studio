@@ -355,8 +355,10 @@
     "keyword": "إضافة مطعم في قوقل ماب",
     "audience": "both",
     "angle": "ملف المحل في قوقل: الساعات، الصور، ورابط صفحتك",
-    "status": "pending",
-    "pillar": "landing"
+    "status": "drafted",
+    "pillar": "landing",
+    "slug": "add-restaurant-google-maps",
+    "seq": 61
   },
   {
     "keyword": "تصاميم انستقرام لصالونات التجميل",
