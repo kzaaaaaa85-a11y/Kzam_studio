@@ -637,8 +637,10 @@
     "keyword": "كابشن صالون نسائي",
     "audience": "salons",
     "angle": "كابشنات قصيرة لكل خدمة: الخدمة والمدة والسعر وطريقة الحجز",
-    "status": "pending",
-    "pillar": "beauty"
+    "status": "drafted",
+    "pillar": "beauty",
+    "slug": "salon-service-captions",
+    "seq": 62
   },
   {
     "keyword": "أفكار محتوى عيادة جلدية",
