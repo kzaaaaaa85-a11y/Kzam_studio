@@ -674,8 +674,10 @@
     "keyword": "أفكار ريلز للمطاعم",
     "audience": "restaurants",
     "angle": "6 لقطات ريلز تتصور في المطبخ بالجوال في أقل من 15 ثانية، وإيش تكتب على أول لقطة",
-    "status": "pending",
-    "pillar": "restaurant"
+    "status": "drafted",
+    "pillar": "restaurant",
+    "slug": "restaurant-reels-ideas",
+    "seq": 63
   },
   {
     "keyword": "منشورات رمضان للمطاعم",
