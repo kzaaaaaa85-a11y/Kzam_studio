@@ -574,8 +574,10 @@
     "keyword": "قبل وبعد منيو مطعم",
     "audience": "restaurants",
     "angle": "منيو مطبوع مكتظ يتحول لمنيو مرتب بالأقسام والأسعار",
-    "status": "pending",
-    "pillar": "before_after"
+    "status": "drafted",
+    "pillar": "before_after",
+    "slug": "restaurant-menu-before-after",
+    "seq": 64
   },
   {
     "keyword": "قبل وبعد صورة طبق",
