@@ -685,8 +685,10 @@
     "keyword": "منشورات رمضان للمطاعم",
     "audience": "restaurants",
     "angle": "جدول محتوى رمضان: قبل الشهر بأسبوعين، الفطور، السحور، العيد، مع كابشن لكل مرحلة",
-    "status": "pending",
-    "pillar": "restaurant"
+    "status": "drafted",
+    "pillar": "restaurant",
+    "slug": "ramadan-restaurant-posts",
+    "seq": 65
   },
   {
     "keyword": "كابشن طبق جديد مطعم",
