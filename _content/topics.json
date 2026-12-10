@@ -648,8 +648,10 @@
     "keyword": "أفكار محتوى عيادة جلدية",
     "audience": "clinics",
     "angle": "محتوى توعوي بدون صور مرضى ولا وعود بنتائج",
-    "status": "pending",
-    "pillar": "beauty"
+    "status": "drafted",
+    "pillar": "beauty",
+    "slug": "dermatology-clinic-content-ideas",
+    "seq": 66
   },
   {
     "keyword": "تصميم بوست عرض للعيادة",
