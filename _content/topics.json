@@ -545,7 +545,9 @@
     "audience": "cafes",
     "angle": "زوايا تصوير الكيك والكوكيز بالجوال جنب النافذة، وإيش تحط في الخلفية",
     "pillar": "cafe",
-    "status": "pending"
+    "status": "drafted",
+    "slug": "cafe-dessert-photography",
+    "seq": 67
   },
   {
     "keyword": "ريلز تحضير القهوة",
