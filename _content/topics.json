@@ -606,8 +606,10 @@
     "keyword": "صفحة هبوط لصالون تجميل",
     "audience": "salons",
     "angle": "صفحة وحدة فيها الخدمات والأسعار وزر حجز على واتساب، قسم بقسم",
-    "status": "pending",
-    "pillar": "landing"
+    "status": "drafted",
+    "pillar": "landing",
+    "slug": "salon-landing-page",
+    "seq": 68
   },
   {
     "keyword": "صفحة حجز موعد عيادة",
