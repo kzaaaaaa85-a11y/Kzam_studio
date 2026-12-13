@@ -661,8 +661,10 @@
     "keyword": "تصميم بوست عرض للعيادة",
     "audience": "clinics",
     "angle": "بوست عرض واضح: الخدمة والسعر والمدة والشروط في سطر",
-    "status": "pending",
-    "pillar": "beauty"
+    "status": "drafted",
+    "pillar": "beauty",
+    "slug": "clinic-offer-post-design",
+    "seq": 69
   },
   {
     "keyword": "هاشتاقات صالونات التجميل",
