@@ -702,8 +702,10 @@
     "keyword": "كابشن طبق جديد مطعم",
     "audience": "restaurants",
     "angle": "صيغ كابشن لإطلاق طبق جديد: اسم الطبق، المكونات، السعر، من متى متوفر",
-    "status": "pending",
-    "pillar": "restaurant"
+    "status": "drafted",
+    "pillar": "restaurant",
+    "slug": "new-dish-launch-captions",
+    "seq": 70
   },
   {
     "keyword": "أفكار محتوى مطعم بيتزا",
