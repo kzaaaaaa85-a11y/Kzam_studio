@@ -585,8 +585,10 @@
     "keyword": "قبل وبعد صورة طبق",
     "audience": "restaurants",
     "angle": "نفس الطبق بصورة ليلية مظلمة ثم صورة عند الشباك وإيش تغير",
-    "status": "pending",
-    "pillar": "before_after"
+    "status": "drafted",
+    "pillar": "before_after",
+    "slug": "dish-photo-before-after",
+    "seq": 71
   },
   {
     "keyword": "قبل وبعد رد على تعليق",
