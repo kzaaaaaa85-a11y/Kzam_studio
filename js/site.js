@@ -59,7 +59,7 @@ document.querySelectorAll('[data-scroll]').forEach(function (btn) {
             name: name,
             whatsapp: phone,
             business_type: data.get('business_type'),
-            business_name: (data.get('business_name') || '').trim() || null,
+            business_name: (((data.get('business_name') || '').trim()) + ' | الباقة: ' + (data.get('package') || 'undecided')).trim(),
             city: (data.get('city') || '').trim() || null,
             source_page: location.pathname.slice(0, 200)
         };
