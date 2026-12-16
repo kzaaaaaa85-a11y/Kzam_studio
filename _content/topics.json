@@ -713,8 +713,10 @@
     "keyword": "أفكار محتوى مطعم بيتزا",
     "audience": "restaurants",
     "angle": "لقطات البيتزا اللي توقف التمرير: سحب الجبن، الفرن، التقطيع، وجدول أسبوع",
-    "status": "pending",
-    "pillar": "restaurant"
+    "status": "drafted",
+    "pillar": "restaurant",
+    "slug": "pizza-restaurant-content-ideas",
+    "seq": 72
   },
   {
     "keyword": "إعلان توصيل مطعم انستقرام",
