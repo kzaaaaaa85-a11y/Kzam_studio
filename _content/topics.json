@@ -672,8 +672,10 @@
     "keyword": "هاشتاقات صالونات التجميل",
     "audience": "salons",
     "angle": "هاشتاقات بالحي والخدمة بدل الهاشتاقات العامة المزدحمة",
-    "status": "pending",
-    "pillar": "beauty"
+    "status": "drafted",
+    "pillar": "beauty",
+    "slug": "salon-hashtags-15-minutes",
+    "seq": 73
   },
   {
     "keyword": "هايلايت انستقرام للصالون",
@@ -722,6 +724,41 @@
     "keyword": "إعلان توصيل مطعم انستقرام",
     "audience": "restaurants",
     "angle": "منشور وستوري التوصيل: المناطق، الحد الأدنى، وقت الوصول، ورابط الطلب",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "أفكار محتوى مطعم شاورما",
+    "audience": "restaurants",
+    "angle": "سيخ الشاورما والتقطيع والصوص: لقطات يومية وجدول أسبوع لمحل شاورما",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "منشورات العيد للمطاعم",
+    "audience": "restaurants",
+    "angle": "منشورات وستوري العيد: أوقات الدوام، طلبات العزايم، وتهنئة بدون كليشيه",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "تصميم بوست وجبة عائلية",
+    "audience": "restaurants",
+    "angle": "بوست الوجبة العائلية: كم شخص، إيش فيها، السعر، وصورة الصينية كاملة",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "كابشن مطعم مشويات",
+    "audience": "restaurants",
+    "angle": "كابشنات جاهزة للمشويات: الفحم، الوزن بالكيلو، ووقت التجهيز",
+    "status": "pending",
+    "pillar": "restaurant"
+  },
+  {
+    "keyword": "منشور ساعات عمل المطعم",
+    "audience": "restaurants",
+    "angle": "منشور وهايلايت ساعات العمل: الدوام اليومي، الجمعة، رمضان، وآخر طلب",
     "status": "pending",
     "pillar": "restaurant"
   }
