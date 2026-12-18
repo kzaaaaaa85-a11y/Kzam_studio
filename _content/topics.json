@@ -554,7 +554,9 @@
     "audience": "cafes",
     "angle": "لقطات تحضير V60 والإسبريسو في 15 ثانية: ترتيب اللقطات والنص على الشاشة",
     "pillar": "cafe",
-    "status": "pending"
+    "status": "drafted",
+    "slug": "coffee-brewing-reels-script",
+    "seq": 74
   },
   {
     "keyword": "منشور بطاقة ولاء للكافيه",
@@ -761,5 +763,40 @@
     "angle": "منشور وهايلايت ساعات العمل: الدوام اليومي، الجمعة، رمضان، وآخر طلب",
     "status": "pending",
     "pillar": "restaurant"
+  },
+  {
+    "keyword": "ريلز عيادة أسنان",
+    "audience": "clinics",
+    "angle": "أفكار ريلز لعيادة أسنان بدون تصوير مرضى: الأدوات، التعقيم، غرفة الانتظار، وأسئلة المرضى",
+    "status": "pending",
+    "pillar": "beauty"
+  },
+  {
+    "keyword": "تصوير أعمال الصالون بالجوال",
+    "audience": "salons",
+    "angle": "تصوير الشعر والأظافر بالجوال: الإضاءة، الخلفية، والزاوية في 3 دقائق بين زبونة وزبونة",
+    "status": "pending",
+    "pillar": "beauty"
+  },
+  {
+    "keyword": "كابشن عيادة أسنان",
+    "audience": "clinics",
+    "angle": "كابشنات جاهزة لعيادة أسنان: تنظيف، تقويم، مواعيد، من غير وعود بنتائج",
+    "status": "pending",
+    "pillar": "beauty"
+  },
+  {
+    "keyword": "خطة محتوى شهرية للصالون",
+    "audience": "salons",
+    "angle": "جدول 30 يوم لصالون نسائي: أيام العروض، أيام الأعمال، وأيام الأسئلة",
+    "status": "pending",
+    "pillar": "beauty"
+  },
+  {
+    "keyword": "بايو انستقرام عيادة",
+    "audience": "clinics",
+    "angle": "بايو عيادة في 4 أسطر: التخصص، الموقع، رابط الحجز، وساعات العمل",
+    "status": "pending",
+    "pillar": "beauty"
   }
 ]
