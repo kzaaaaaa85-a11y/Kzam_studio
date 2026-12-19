@@ -619,8 +619,10 @@
     "keyword": "صفحة حجز موعد عيادة",
     "audience": "clinics",
     "angle": "صفحة حجز من 4 خانات توصل على واتساب، بدون وعود علاجية",
-    "status": "pending",
-    "pillar": "landing"
+    "status": "drafted",
+    "pillar": "landing",
+    "slug": "clinic-booking-page-mistakes",
+    "seq": 75
   },
   {
     "keyword": "منيو إلكتروني للمطاعم بالصور",
@@ -798,5 +800,40 @@
     "angle": "بايو عيادة في 4 أسطر: التخصص، الموقع، رابط الحجز، وساعات العمل",
     "status": "pending",
     "pillar": "beauty"
+  },
+  {
+    "keyword": "أفكار محتوى كافيه مختص",
+    "audience": "cafes",
+    "angle": "10 لقطات عن المحصول والتحميص وأدوات التحضير، بلغة يفهمها الزبون العادي",
+    "status": "pending",
+    "pillar": "cafe"
+  },
+  {
+    "keyword": "كابشن مشروب بارد للكافيه",
+    "audience": "cafes",
+    "angle": "8 كابشنات لمشروبات باردة بأسعار بالريال، لكل وقت في اليوم",
+    "status": "pending",
+    "pillar": "cafe"
+  },
+  {
+    "keyword": "منشور مشروب الموسم للكافيه",
+    "audience": "cafes",
+    "angle": "أسبوع إطلاق مشروب موسمي: يوم تشويق، يوم إطلاق، ويوم تذكير",
+    "status": "pending",
+    "pillar": "cafe"
+  },
+  {
+    "keyword": "ريلز كافيه بدون وجوه",
+    "audience": "cafes",
+    "angle": "7 لقطات تصورها بالجوال بدون ما يطلع وجه أحد من الفريق أو الزبائن",
+    "status": "pending",
+    "pillar": "cafe"
+  },
+  {
+    "keyword": "تصميم منيو مشروبات كافيه",
+    "audience": "cafes",
+    "angle": "منيو مشروبات ينقرا في 10 ثواني: مجموعات، أحجام، أسعار، بدون زحمة",
+    "status": "pending",
+    "pillar": "cafe"
   }
 ]
