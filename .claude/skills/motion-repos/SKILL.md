@@ -53,6 +53,10 @@ The cloud container has Node, Python, Playwright's Chromium (`/opt/pw-browsers/c
 
 Extra (not in the video, already in Ismail's toolkit): [ManimCommunity/manim](https://github.com/ManimCommunity/manim) for math, charts and data explainers (`pip install manim`), and the `remotion-video` skill for reels and captions.
 
+## Kzam house template (start here for Kzam reels)
+
+`_tools/motion-reel/` holds the first approved Kzam motion reel (Remotion, 1080x1920, 17 s): hook slam, magician card flourish, beat-cut flashes, price roll, logo lockup, all on the beat, Kzam colors and Cairo font. Read its README, run `bash _tools/motion-reel/setup.sh`, then copy or edit `src/Reel.tsx` for a new reel instead of starting from zero.
+
 ## Ready combos (pick by content type)
 
 - Reels and quick tech explainers: Claude Animation Base + React Postprocessing.
