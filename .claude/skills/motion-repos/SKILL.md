@@ -17,7 +17,7 @@ Ismail's standing instruction: pick and use these tools on your own when a job n
 2. Read its README (and any guide file it names) before building: install steps change.
 3. Build the video on top of it, render to MP4, check frames (contact sheet or stills) before showing Ismail.
 
-The cloud container has Node, Python, Playwright's Chromium (`/opt/pw-browsers/chromium`) and can install ffmpeg with apt. Blender is on Ismail's computer, not in the container (see tool 8).
+The cloud container has Node, Python, Playwright's Chromium (`/opt/pw-browsers/chromium`) and can install ffmpeg with apt. For Blender use the hosted 3D Jutsu on the `calude` connector (see tool 8).
 
 ## The 10 tools, in 4 levels
 
@@ -42,7 +42,7 @@ The cloud container has Node, Python, Playwright's Chromium (`/opt/pw-browsers/c
 | # | Repo | Use it for | How |
 |---|---|---|---|
 | 7 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | Any 3D in the browser: rotating products, 3D type, particles, globes, camera flythroughs | `npm i three` (or a CDN import in one HTML file). Render frames with Playwright and join with ffmpeg, or render inside Remotion (`@remotion/three`). |
-| 8 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) (Blender MCP) | Full 3D scenes built by talking: modeling, materials, lights, camera, cinematic renders | Ismail already has Blender and the Blender skill installed (he confirmed 2026-12-19): never tell him to install anything. Order to try: (a) Blender MCP tools if they show up in the session (search ToolSearch "blender"); (b) in a cloud session, the hosted Blender on his `calude` connector: 3D Jutsu (`scene_builder_3d_*` tools, real Blender 5.2 by Python, free to build and render; load `get_preset_instructions` with `/3d-jutsu` first); paid Blender Studio (`gpu_rent` kind blender_studio) only if he approves the price; (c) attach his computer (list_computer_folders, then request_computer_folder) to drive his local Blender; (d) three.js as the last fallback. Community project, not from the Blender Foundation. |
+| 8 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) (Blender MCP) | Full 3D scenes built by talking: modeling, materials, lights, camera, cinematic renders | DEFAULT (Ismail's decision, 2026-12-19): use the hosted Blender on his `calude` connector, 3D Jutsu (`scene_builder_3d_*` tools: real Blender 5.2 driven by Python, free to build and render). Load `get_preset_instructions` with `/3d-jutsu` first, then create or open a project and build. Do not ask him to install Blender or connect his computer, and do not set up the local Blender MCP. Paid Blender Studio (`gpu_rent` kind blender_studio) only if a job truly needs it and he approves the price. If the `calude` tools are unavailable, fall back to three.js. Community project, not from the Blender Foundation. |
 
 ### Level 4: sync and pro templates
 
@@ -56,7 +56,7 @@ Extra (not in the video, already in Ismail's toolkit): [ManimCommunity/manim](ht
 ## Ready combos (pick by content type)
 
 - Reels and quick tech explainers: Claude Animation Base + React Postprocessing.
-- Documentary or science videos: Lemo Opuscar or Blender MCP, with React Rapier for physics.
+- Documentary or science videos: Lemo Opuscar or Blender (hosted 3D Jutsu), with React Rapier for physics.
 - Product or app ad: Video ShotCraft + librosa (cuts locked to the music).
 
 ## Rules
