@@ -17,7 +17,7 @@ Ismail's standing instruction: pick and use these tools on your own when a job n
 2. Read its README (and any guide file it names) before building: install steps change.
 3. Build the video on top of it, render to MP4, check frames (contact sheet or stills) before showing Ismail.
 
-The cloud container has Node, Python, Playwright's Chromium (`/opt/pw-browsers/chromium`) and can install ffmpeg with apt. Blender is not there (see tool 8).
+The cloud container has Node, Python, Playwright's Chromium (`/opt/pw-browsers/chromium`) and can install ffmpeg with apt. Blender is on Ismail's computer, not in the container (see tool 8).
 
 ## The 10 tools, in 4 levels
 
@@ -42,7 +42,7 @@ The cloud container has Node, Python, Playwright's Chromium (`/opt/pw-browsers/c
 | # | Repo | Use it for | How |
 |---|---|---|---|
 | 7 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | Any 3D in the browser: rotating products, 3D type, particles, globes, camera flythroughs | `npm i three` (or a CDN import in one HTML file). Render frames with Playwright and join with ffmpeg, or render inside Remotion (`@remotion/three`). |
-| 8 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) (Blender MCP) | Full 3D scenes built by talking: modeling, materials, lights, camera, cinematic renders | Needs Blender on Ismail's own computer plus the add-on and the MCP server (`uvx mcp-for-blender setup`, check README), then restart the AI app. Cannot run in a cloud session without his computer attached. Community project, not from the Blender Foundation. If no Blender, use three.js instead. |
+| 8 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) (Blender MCP) | Full 3D scenes built by talking: modeling, materials, lights, camera, cinematic renders | Blender is already installed on Ismail's computer (he confirmed 2026-12-19): do not tell him to install it. Use it through the Blender MCP tools if they are connected; in a cloud session, attach his computer (list_computer_folders, then request_computer_folder) to drive it. If the add-on or MCP server is missing, set it up per the README (`uvx mcp-for-blender setup`). Use three.js only when his computer is offline. Community project, not from the Blender Foundation. |
 
 ### Level 4: sync and pro templates
 
