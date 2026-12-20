@@ -685,8 +685,10 @@
     "keyword": "هايلايت انستقرام للصالون",
     "audience": "salons",
     "angle": "5 هايلايت تجاوب الزبونة قبل ما تراسلك: الأسعار والمكان والحجز",
-    "status": "pending",
-    "pillar": "beauty"
+    "status": "drafted",
+    "pillar": "beauty",
+    "slug": "salon-instagram-highlights",
+    "seq": 76
   },
   {
     "keyword": "أفكار ريلز للمطاعم",
