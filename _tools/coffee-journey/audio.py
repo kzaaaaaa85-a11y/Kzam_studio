@@ -53,4 +53,14 @@ for i,m in enumerate((76,79,84,88)): add(fx,F(408)+i*.07,bell(m+0),.09,(i-1.5)*.
 for f in (6,90,162,220,286,348,410): t=tm(.09); add(fx,F(f),np.sin(2*np.pi*(500+2600*t)*t)*np.exp(-38*t),.16)
 x=mus+fx*.95; x*=np.minimum(1,np.linspace(0,D,N)/.03)[:,None]*np.clip((D-t[:0].size-np.arange(N)/SR)/.9,0,1)[:,None]
 x=np.tanh(x*1.25); x=x/np.abs(x).max()*.89
+# opening shot: 56 frames of tension, then the music lands on the first factory frame
+HK=56/24; main=x; N=int(SR*HK); D=HK; t=np.arange(N)/SR; fx=np.zeros((N,2))
+def boom(f,g=1): q=tm(.9); add(fx,F(f),np.sin(2*np.pi*(42*q+14*(1-np.exp(-q*14))/2))*np.exp(-4.5*q),.95*g); add(fx,F(f),noise(.3,300,4000,16),.4*g)
+boom(0,.75)
+for f in (6,12,17,20,22): add(fx,F(f),noise(.03,2500,8000,130),.3)
+q=np.arange(int(SR*F(24)))/SR; s=filt(rng.normal(size=len(q)),300,5000); add(fx,0,s/np.abs(s).max()*(q/q[-1])**3,.5)   # riser into the flip
+boom(25,1.1); add(fx,F(26),bell(83,.9),.16); add(fx,F(28),bell(90,.8),.12)
+for u in np.sort(rng.random(260))**.6: add(fx,F(28)+u*(HK-F(28)-.05),noise(.035,1500,6500,rng.uniform(80,160)),.10+.28*u*u,rng.uniform(-.7,.7))
+s=filt(rng.normal(size=int(SR*(HK-F(30)))),500,6000); add(fx,F(30),s/np.abs(s).max()*np.linspace(0,1,len(s))**2,.55)
+hk=np.tanh(fx*1.2); hk=hk/np.abs(hk).max()*.89; x=np.concatenate([hk,main])
 w=wave.open('audio.wav','wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x*32767).astype('<i2').tobytes()); w.close()
