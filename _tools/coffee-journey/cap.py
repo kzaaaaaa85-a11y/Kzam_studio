@@ -13,13 +13,17 @@ def end():
     im=Image.new('RGBA',(1080,420)); d=ImageDraw.Draw(im)
     d.text((540,120),'من الحبّة',font=F(130,900),fill=G,anchor='mm',direction='rtl',stroke_width=10,stroke_fill=C)
     d.text((540,290),'لحد الكيس',font=F(130,900),fill=G,anchor='mm',direction='rtl',stroke_width=10,stroke_fill=C); return im
-os.makedirs('ov',exist_ok=True); P=[(a,b,pill(n,t)) for a,b,n,t in S]; E=end()
+def sign():
+    lg=Image.open('../motion-reel/logo.png').convert('RGBA'); lg=lg.resize((640,int(640*lg.height/lg.width)),Image.LANCZOS)
+    im=Image.new('RGBA',(860,440)); d=ImageDraw.Draw(im); d.rounded_rectangle((20,30,840,420),70,fill=(0,0,0,50)); d.rounded_rectangle((20,18,840,408),70,fill=G)
+    im.alpha_composite(lg,(430-320,213-lg.height//2)); return im
+os.makedirs('ov',exist_ok=True); P=[(a,b,pill(n,t)) for a,b,n,t in S]; E=end(); Z=sign()
 ease=lambda u:1+2.2*(u-1)**3+1.2*(u-1)**2
 for f in range(1,481):
     fr=Image.new('RGBA',(1080,1920))
-    for a,b,im in P+[(410,999,E)]:
+    for a,b,im in P+[(402,436,E),(438,999,Z)]:
         if a<=f<=b:
             i=min(1,(f-a+1)/9); o=min(1,(b-f+1)/6); s=.6+.4*ease(i); al=min(1,i*2)*o
             q=im.resize((int(im.width*s),int(im.height*s)),Image.LANCZOS); q.putalpha(q.getchannel('A').point(lambda v:int(v*al)))
-            fr.alpha_composite(q,((1080-q.width)//2,int((250 if im is not E else 330)-q.height/2-30*(1-o))+(60 if im is E else 0)))
+            fr.alpha_composite(q,((1080-q.width)//2,int((330 if im in (E,Z) else 250)-q.height/2-30*(1-o))+(60 if im in (E,Z) else 0)))
     fr.save(f'ov/{f-1:05d}.png',compress_level=1)
