@@ -373,6 +373,15 @@ if not globals().get('KIT_ONLY'):
         a = R(0, 2*pi); q = R(1.5, 2.4); m_ = random.choice((0, 0, 1, 2)); o = disc_slice(.2, .05, tom, WET, 32) if m_ == 1 else (onion_ring(.2) if m_ == 2 else cyl((0, 0, 0), .035, .035, SEED, bv=.014, n=8)); per = R(120, 180); f0 = 395-R(0, per)
         o.location = (X+q*cos(a), .3+abs(q*sin(a))*.9, 0); key(o, 'location', [(f0, 8.6), (f0+per, .8)], 'LINEAR', idx=2, cyc=True); key(o, 'rotation_euler', [(f0, 0), (f0+per, R(5, 9))], 'LINEAR', idx=0, cyc=True)
 
+    # drinks fridge that fills the wall during the last camera move
+    X = 35.9; GLOW = mat('fridge', '#FFF1D2', .5, emit=.9)
+    box((X, 1.7, 2.9), (3.3, 1.5, 5.6), RED, .25); box((X, .93, 2.75), (2.8, .06, 4.3), GLOW, .02); box((X, .93, 5.3), (2.8, .08, .5), CREAM, .03)
+    for s in (-1, 1): box((X+s*1.45, .9, 2.75), (.1, .14, 4.5), CHROME, .02)
+    for j in range(4):
+        z = .72+j*1.08; box((X, .7, z-.04), (2.8, .5, .07), CHROME, .02)
+        for i in range(5):
+            m_ = (RED, MUST, CHERRY, CREAM)[(i+j) % 4]; x = X-1.12+.56*i; cyl((x, .68, z+.4), .2, .72, m_, bv=.04, n=28); cyl((x, .68, z+.77), .165, .05, CHROME, bv=.01, n=28)
+
     # ---------- light and camera
     W = bpy.data.worlds.new('w'); sc.world = W; W.use_nodes = True; bgd = W.node_tree.nodes.get('Background') or W.node_tree.nodes.new('ShaderNodeBackground'); bgd.inputs[0].default_value = lin('#FFF0DD'); bgd.inputs[1].default_value = .5
     tgt = bpy.data.objects.new('tgt', None); rig = bpy.data.objects.new('rig', None); [sc.collection.objects.link(o) for o in (tgt, rig)]
