@@ -57,6 +57,15 @@ Extra (not in the video, already in Ismail's toolkit): [ManimCommunity/manim](ht
 
 `_tools/motion-reel/` holds the first approved Kzam motion reel (Remotion, 1080x1920, 17 s): hook slam, magician card flourish, beat-cut flashes, price roll, logo lockup, all on the beat, Kzam colors and Cairo font. Read its README, run `bash _tools/motion-reel/setup.sh`, then copy or edit `src/Reel.tsx` for a new reel instead of starting from zero.
 
+## Blender 3D product journey (approved by Ismail, 2026-12-31)
+
+`_tools/coffee-journey/` is a 22 s Blender reel built in Python: hook shot, one camera move past six machines, Arabic captions, original soundtrack, Kzam logo ending. Read its README and reuse its helpers (beans, machines, belts, bags, lights, camera path) for new product reels (burger, pizza, perfume...).
+
+- Build with `bpy==5.3.1` from PyPI in a Python 3.13 venv. It runs in the cloud container; no install on Ismail's laptop (Intel UHD 600, useless for rendering).
+- Rendering here has no GPU: 50% size with 10 samples takes about 10 s per frame, 1.5 h for 20 s. Run `_tools/blender-colab/render.py <folder> 0 --cpu` in the background; it resumes after a stop.
+- Full quality: `_tools/blender-colab/blender_render.ipynb` on a free Colab GPU (not yet tried on a real GPU).
+- Send test stills, then the hook with sound, before the full render ends. The hook matters most to him: a surprising true fact, readable from the first frame.
+
 ## Ready combos (pick by content type)
 
 - Reels and quick tech explainers: Claude Animation Base + React Postprocessing.
