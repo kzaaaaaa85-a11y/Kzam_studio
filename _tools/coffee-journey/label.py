@@ -1,0 +1,11 @@
+from PIL import Image, ImageDraw, ImageFont
+W,H=880,940; im=Image.new('RGB',(W,H),'#F6E7CC'); d=ImageDraw.Draw(im)
+f=lambda s,w: (lambda x:(x.set_variation_by_axes([w]) if len(x.get_variation_axes())==1 else x.set_variation_by_axes([w,0]),x)[1])(ImageFont.truetype('../fonts/Cairo.ttf',s))
+print(ImageFont.truetype('../fonts/Cairo.ttf',10).get_variation_axes())
+d.rectangle((0,0,W,330),fill='#16463C'); d.rectangle((0,330,W,348),fill='#D98452')
+b=Image.new('L',(400,400)); bd=ImageDraw.Draw(b); bd.ellipse((90,30,310,370),fill=255)
+pts=[(200+34*__import__('math').sin(t/20*6.28),30+340*t/20) for t in range(21)]; bd.line(pts,fill=0,width=22,joint='curve')
+b=b.rotate(-28,resample=3).resize((270,270)); im.paste('#F6E7CC',(W//2-135,32),b)
+d.text((W/2,520),'قهوة',font=f(300,900),fill='#3A1B0C',anchor='mm',direction='rtl')
+d.text((W/2,745),'محمّصة ومطحونة طازة',font=f(74,700),fill='#16463C',anchor='mm',direction='rtl')
+d.text((W/2,860),'٢٥٠ جرام',font=f(62,700),fill='#D06A3C',anchor='mm',direction='rtl'); im.save('label.png')
