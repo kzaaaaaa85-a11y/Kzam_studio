@@ -464,7 +464,7 @@ def build():
     home = replace_block(home, 'blog-latest', latest)
     write_text(home_path, home)
     urls = [(SITE + '/', posts[0]['date'] if posts else today())]
-    urls.append((SITE + '/social-media-design-prices-saudi/', '2026-11-23'))  # hand-written landing page
+    urls.append((SITE + '/social-media-design-prices-saudi/', '2027-01-01'))  # hand-written landing page
     if posts:
         urls.append((SITE + '/blog/', posts[0]['date']))
         urls += [(f'{SITE}/blog/{p["slug"]}/', p.get('updated', p['date'])) for p in posts]
