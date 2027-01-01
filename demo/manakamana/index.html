@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang='ar' dir='rtl'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='noindex'><title>Manakamana Cargo — طلب شحن</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;background:#0b1e3a;color:#f5f1e6}main{max-width:640px;margin:auto;padding:28px 20px 48px}h1{font-size:2rem;line-height:1.3;margin:.4em 0}.sub{color:#c9d4e8;line-height:1.9}.card{background:#12294d;border:1px solid #2a4470;border-radius:16px;padding:20px;margin:18px 0}label{display:block;margin:14px 0 6px;color:#e8d9a8}select,input{width:100%;padding:13px;border-radius:10px;border:1px solid #2a4470;background:#0b1e3a;color:#fff;font-size:1rem}.btn{display:block;text-align:center;background:#c9a227;color:#0b1e3a;font-weight:700;padding:16px;border-radius:12px;text-decoration:none;margin-top:20px;font-size:1.1rem}.badge{display:inline-block;background:#1d7a4f;color:#fff;padding:4px 12px;border-radius:99px;font-size:.9rem}.badge.off{background:#8a3324}.meta{color:#c9d4e8;line-height:2}footer{color:#8fa3c4;font-size:.85rem;text-align:center;margin-top:28px}</style></head><body><main>
+<h1>Manakamana Cargo</h1>
+<p class='sub'>اشحن لنيبال وبنغلاديش والهند. الفروانية، الكويت. تقييم 5.0 من 12 مراجعة.</p>
+<p><span class='badge' id='status'>…</span></p>
+<div class='card'>
+<label>الوجهة</label><select id='t'><option>نيبال</option><option>بنغلاديش</option><option>الهند</option></select>
+<label>نوع الشحن</label><select id='h'><option>جوي</option><option>بحري</option></select>
+<label>عدد الكراتين</label><input type='number' id='d' min='1' value='1'>
+<label>اسمك</label><input id='n' placeholder='الاسم'>
+<a class='btn' id='go' href='#'>أرسل طلب الشحن واتساب</a>
+</div>
+<p class='meta'>كل يوم: 10 صباحاً – 10 مساءً<br>مكتب 6، الدور الأرضي، الواحة مول، الفروانية<br><a style='color:#e8d9a8' href='tel:+96566149335'>اتصال: ‎+965 6614 9335</a></p>
+<footer>صفحة تجريبية من Kzam Studio</footer></main><script>
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kuwait'}));
+const mins=now.getHours()*60+now.getMinutes();
+const open=mins>=600&&mins<1320;
+const s=document.getElementById('status');s.textContent=open?'مفتوح الآن':'مسكّر الآن';if(!open)s.classList.add('off');
+document.getElementById('go').onclick=e=>{e.preventDefault();
+const msg=`طلب شحن%0Aالوجهة: ${t.value}%0Aالنوع: ${h.value}%0Aعدد الكراتين: ${d.value}%0Aالاسم: ${n.value}`;
+location.href='https://wa.me/96566149335?text='+msg;};
+</script></body></html>

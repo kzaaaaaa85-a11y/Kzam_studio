@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang='ar' dir='rtl'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='noindex'><title>شركة كثب الرائدة للمحاماة — جدة</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;background:#0b1e3a;color:#f5f1e6}main{max-width:640px;margin:auto;padding:28px 20px 48px}h1{font-size:2rem;line-height:1.3;margin:.4em 0}.sub{color:#c9d4e8;line-height:1.9}.card{background:#12294d;border:1px solid #2a4470;border-radius:16px;padding:20px;margin:18px 0}label{display:block;margin:14px 0 6px;color:#e8d9a8}select,input,textarea{width:100%;padding:13px;border-radius:10px;border:1px solid #2a4470;background:#0b1e3a;color:#fff;font-size:1rem;font-family:inherit}.btn{display:block;text-align:center;background:#c9a227;color:#0b1e3a;font-weight:700;padding:16px;border-radius:12px;text-decoration:none;margin-top:20px;font-size:1.1rem}.badge{display:inline-block;background:#1d7a4f;color:#fff;padding:4px 12px;border-radius:99px;font-size:.9rem}.badge.off{background:#8a3324}.meta{color:#c9d4e8;line-height:2}footer{color:#8fa3c4;font-size:.85rem;text-align:center;margin-top:28px}</style></head><body><main>
+<h1>قضيتك نتابعها عن كثب</h1>
+<p class='sub'>شركة كثب الرائدة للمحاماة والاستشارات القانونية، مقابل مجمع محاكم التنفيذ والاستئناف، طريق الأمير سلطان الفرعي، جدة. تقييم 5.0 من 47 مراجعة.</p>
+<p><span class='badge' id='status'>…</span></p>
+<div class='card'>
+<label>وش موضوعك؟</label><select id='t'><option>تنفيذ</option><option>استئناف</option><option>قضية تجارية</option><option>قضية عمالية</option><option>أحوال شخصية</option><option>استشارة قانونية</option><option>موضوع آخر</option></select>
+<label>وينك؟</label><input id='c' placeholder='المدينة'>
+<label>كلمتين عن الموضوع</label><textarea id='m' rows='3' placeholder='اكتب باختصار، بدون تفاصيل حساسة'></textarea>
+<label>اسمك</label><input id='n' placeholder='الاسم'>
+<a class='btn' id='go' href='#'>أرسل طلبك واتساب</a>
+</div>
+<p class='meta'>الأحد إلى الخميس: 8:30 صباحاً – 4:30 عصراً<br>السبت: 5 – 9 مساءً<br>الجمعة: مغلق<br><a style='color:#e8d9a8' href='tel:+966579771114'>اتصال: ‎+966 57 977 1114</a></p>
+<footer>صفحة تجريبية من Kzam Studio</footer></main><script>
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'}));
+const day=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+let open=false;
+if(day>=0&&day<=4)open=mins>=510&&mins<990;
+if(day===6)open=mins>=1020&&mins<1260;
+const s=document.getElementById('status');s.textContent=open?'مفتوح الآن':'مسكّر الآن';if(!open)s.classList.add('off');
+document.getElementById('go').onclick=e=>{e.preventDefault();
+const txt='السلام عليكم، عندي موضوع: '+document.getElementById('t').value+'\nالمدينة: '+document.getElementById('c').value+'\nباختصار: '+document.getElementById('m').value+'\nالاسم: '+document.getElementById('n').value;
+location.href='https://wa.me/966579771114?text='+encodeURIComponent(txt);};
+</script></body></html>
